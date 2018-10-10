@@ -17,7 +17,7 @@ go get -u github.com/attache/attache
 
 ## Documentation
 
-- [[Quickstart|quickstart]] _a quick getting started guide_
-- [[CLI|cli]] _how to use the `attache` command_
-- [[Attache|attache]] _what you need to know about the package_
+- [[Quickstart|quickstart]]
+- [Attache (godoc)](https://godoc.org/github.com/attache/attache)
+- ~CLI~ (coming soon)
 
